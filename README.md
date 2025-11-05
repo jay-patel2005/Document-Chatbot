@@ -26,7 +26,7 @@ A Streamlit-based chatbot that can answer questions from uploaded PDF, DOCX, or 
 1. Clone the repo:
 
 ```bash
-git clone git@github.com:kunj2803/Docuchat-Chatbot.git
+git clone git@github.com:jay-patel2005/Document-Chatbot.git
 cd docuchat-gemini
 ```
 
